@@ -92,7 +92,7 @@
     {
         "path": "/authors/rachel-m-jorgenson/index.html",
         "type": "file",
-        "md5": "f1598aabe04af27f4289e0b4be3bf56e"
+        "md5": "017a8dfba975fdfe7610bdaf68fd5bce"
     },
     {
         "path": "authors/rachel-m-jorgenson/page",
@@ -107,7 +107,7 @@
     {
         "path": "/authors/rachel-m-jorgenson/page/2/index.html",
         "type": "file",
-        "md5": "f51f50811d11bd59280824e96e532be9"
+        "md5": "778d3f37780c0c3680054aa92da4da0a"
     },
     {
         "path": "authors/rachel-m-jorgenson/page/3",
@@ -117,7 +117,17 @@
     {
         "path": "/authors/rachel-m-jorgenson/page/3/index.html",
         "type": "file",
-        "md5": "636cf524b1014533c3b2f67a40c4b149"
+        "md5": "11217d39444d111e544c4217afd26807"
+    },
+    {
+        "path": "authors/rachel-m-jorgenson/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/rachel-m-jorgenson/page/4/index.html",
+        "type": "file",
+        "md5": "e458ccdf04cc383dcad301cf77d0dd7a"
     },
     {
         "path": "bringing-rich-color-and-timeless-elegance-into-living-spaces",
@@ -127,7 +137,7 @@
     {
         "path": "/bringing-rich-color-and-timeless-elegance-into-living-spaces/index.html",
         "type": "file",
-        "md5": "69afb27dee26198a2fc929c52ba2f482"
+        "md5": "d98c65713dfd8c46f53339b4c50eb331"
     },
     {
         "path": "bringing-timeless-elegance-and-modern-comfort-into-your-living-space",
@@ -137,7 +147,7 @@
     {
         "path": "/bringing-timeless-elegance-and-modern-comfort-into-your-living-space/index.html",
         "type": "file",
-        "md5": "d67883db409e7f06884d13a8270b2d29"
+        "md5": "063e7d0dfa6a32c4e1aeea500b6098f6"
     },
     {
         "path": "contact-us",
@@ -157,7 +167,7 @@
     {
         "path": "/creating-a-comfortable-and-functional-living-room-with-modern-furniture/index.html",
         "type": "file",
-        "md5": "29a186d4d36f77951556511e05d0903d"
+        "md5": "bb4febb28cb3c9fdf528f354d566dfa3"
     },
     {
         "path": "creating-a-comfortable-home-with-smart-seating-and-modern-furniture-design",
@@ -167,7 +177,7 @@
     {
         "path": "/creating-a-comfortable-home-with-smart-seating-and-modern-furniture-design/index.html",
         "type": "file",
-        "md5": "25b2d90390c2ac13a547672983cdec09"
+        "md5": "5f9ae6499488370a030336d28e0ca554"
     },
     {
         "path": "creating-an-elegant-living-room-with-rich-colors-and-timeless-furniture",
@@ -177,7 +187,7 @@
     {
         "path": "/creating-an-elegant-living-room-with-rich-colors-and-timeless-furniture/index.html",
         "type": "file",
-        "md5": "9892f109129355faa308fc2b18bfc324"
+        "md5": "88f7863c379b3a7c347b19fd7a256e31"
     },
     {
         "path": "elevating-modern-interiors-with-elegant-and-functional-furniture",
@@ -187,17 +197,37 @@
     {
         "path": "/elevating-modern-interiors-with-elegant-and-functional-furniture/index.html",
         "type": "file",
-        "md5": "999b86647daa38639f4f5c5ba08f358b"
+        "md5": "713dc574ac2e7ef8e7ea487d50d2eed2"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "3a3c2db8916aa2eaa17755df13d44647"
+        "md5": "cc0320872793a117b3fd4392251740df"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "551462d7ecc8301f876b474d52f32795"
+        "md5": "641d90567be9129145313ccac8e113b1"
+    },
+    {
+        "path": "how-to-add-timeless-elegance-and-comfort-to-your-home-with-statement-seating",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-add-timeless-elegance-and-comfort-to-your-home-with-statement-seating/index.html",
+        "type": "file",
+        "md5": "7564e0c853565a9f9d72df8b6c4f86da"
+    },
+    {
+        "path": "how-to-bring-warmth-and-sophistication-into-your-living-room-with-leather-furniture",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-bring-warmth-and-sophistication-into-your-living-room-with-leather-furniture/index.html",
+        "type": "file",
+        "md5": "16db357ca9cce88731c01d4b71b04f3e"
     },
     {
         "path": "how-to-choose-the-perfect-sofa-for-a-comfortable-and-stylish-living-room",
@@ -207,7 +237,17 @@
     {
         "path": "/how-to-choose-the-perfect-sofa-for-a-comfortable-and-stylish-living-room/index.html",
         "type": "file",
-        "md5": "c84a68e66caacfecd0f34e14a223e906"
+        "md5": "ab083c036778edb7abb2477f269c67ac"
+    },
+    {
+        "path": "how-to-create-a-comfortable-and-stylish-living-room-with-corner-sofas",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-create-a-comfortable-and-stylish-living-room-with-corner-sofas/index.html",
+        "type": "file",
+        "md5": "7a494321fe4d1be429b86e0d4967c6b2"
     },
     {
         "path": "how-to-create-a-warm-and-sophisticated-living-room-with-timeless-furniture",
@@ -217,12 +257,12 @@
     {
         "path": "/how-to-create-a-warm-and-sophisticated-living-room-with-timeless-furniture/index.html",
         "type": "file",
-        "md5": "dc62c60393b18341cb540085153f0307"
+        "md5": "cb17f19d67d9b8123da537b04312f791"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "ca0e9da44e57849ad5d62909288b6e22"
+        "md5": "0bfa4f5c2efe5d26c4102d3c89f54c91"
     },
     {
         "path": "maximizing-comfort-and-style-with-modern-living-room-seating",
@@ -232,7 +272,7 @@
     {
         "path": "/maximizing-comfort-and-style-with-modern-living-room-seating/index.html",
         "type": "file",
-        "md5": "8f2931ddffe9a433ae2979f6dc0ba0f6"
+        "md5": "ac84c01c8f876c6ae51fe23077584417"
     },
     {
         "path": "media",
@@ -850,6 +890,326 @@
         "md5": "2abae0c11f88b847ac729b5567a06fbe"
     },
     {
+        "path": "media/posts/18",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/images-2026-11-30T013219.409.jpg",
+        "type": "file",
+        "md5": "8b2ce3660aed936d369f9dd95193e909"
+    },
+    {
+        "path": "/media/posts/18/images-2026-11-30T013225.201.jpg",
+        "type": "file",
+        "md5": "7a64e3643fa848dc9a02e942c71e0f00"
+    },
+    {
+        "path": "media/posts/18/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013219.409-2xl.jpg",
+        "type": "file",
+        "md5": "c6d915fc44e9ecb427434b1fe2c48a84"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013219.409-lg.jpg",
+        "type": "file",
+        "md5": "c6d915fc44e9ecb427434b1fe2c48a84"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013219.409-md.jpg",
+        "type": "file",
+        "md5": "c6d915fc44e9ecb427434b1fe2c48a84"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013219.409-sm.jpg",
+        "type": "file",
+        "md5": "c6d915fc44e9ecb427434b1fe2c48a84"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013219.409-xl.jpg",
+        "type": "file",
+        "md5": "c6d915fc44e9ecb427434b1fe2c48a84"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013219.409-xs.jpg",
+        "type": "file",
+        "md5": "c6d915fc44e9ecb427434b1fe2c48a84"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013225.201-2xl.jpg",
+        "type": "file",
+        "md5": "d77bc701fdfd7a3581981962e106b23b"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013225.201-lg.jpg",
+        "type": "file",
+        "md5": "d77bc701fdfd7a3581981962e106b23b"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013225.201-md.jpg",
+        "type": "file",
+        "md5": "d77bc701fdfd7a3581981962e106b23b"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013225.201-sm.jpg",
+        "type": "file",
+        "md5": "d77bc701fdfd7a3581981962e106b23b"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013225.201-xl.jpg",
+        "type": "file",
+        "md5": "d77bc701fdfd7a3581981962e106b23b"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T013225.201-xs.jpg",
+        "type": "file",
+        "md5": "d77bc701fdfd7a3581981962e106b23b"
+    },
+    {
+        "path": "media/posts/19",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/images-2026-11-30T013607.273.jpg",
+        "type": "file",
+        "md5": "003f55c4c384983c057aa68da9e8e0ea"
+    },
+    {
+        "path": "/media/posts/19/images-2026-11-30T013614.811.jpg",
+        "type": "file",
+        "md5": "d77009944d5914ac1c81893a57bd0f0a"
+    },
+    {
+        "path": "media/posts/19/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013607.273-2xl.jpg",
+        "type": "file",
+        "md5": "b482b1a118d15e993c3693a300a9c91f"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013607.273-lg.jpg",
+        "type": "file",
+        "md5": "b482b1a118d15e993c3693a300a9c91f"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013607.273-md.jpg",
+        "type": "file",
+        "md5": "b482b1a118d15e993c3693a300a9c91f"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013607.273-sm.jpg",
+        "type": "file",
+        "md5": "b482b1a118d15e993c3693a300a9c91f"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013607.273-xl.jpg",
+        "type": "file",
+        "md5": "b482b1a118d15e993c3693a300a9c91f"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013607.273-xs.jpg",
+        "type": "file",
+        "md5": "b482b1a118d15e993c3693a300a9c91f"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013614.811-2xl.jpg",
+        "type": "file",
+        "md5": "4573fd2995dba16a4ef08428aa53d79b"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013614.811-lg.jpg",
+        "type": "file",
+        "md5": "4573fd2995dba16a4ef08428aa53d79b"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013614.811-md.jpg",
+        "type": "file",
+        "md5": "4573fd2995dba16a4ef08428aa53d79b"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013614.811-sm.jpg",
+        "type": "file",
+        "md5": "4573fd2995dba16a4ef08428aa53d79b"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013614.811-xl.jpg",
+        "type": "file",
+        "md5": "4573fd2995dba16a4ef08428aa53d79b"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T013614.811-xs.jpg",
+        "type": "file",
+        "md5": "4573fd2995dba16a4ef08428aa53d79b"
+    },
+    {
+        "path": "media/posts/20",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/20/images-2026-11-30T013941.479.jpg",
+        "type": "file",
+        "md5": "ef5c28316f79ab384e2bf5ced7fb7b81"
+    },
+    {
+        "path": "/media/posts/20/images-2026-11-30T013947.835.jpg",
+        "type": "file",
+        "md5": "f0ff7a4344cd6f9cb4dee79592918550"
+    },
+    {
+        "path": "media/posts/20/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013941.479-2xl.jpg",
+        "type": "file",
+        "md5": "f74a95e52149029cd8f56b145bce4d5a"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013941.479-lg.jpg",
+        "type": "file",
+        "md5": "f74a95e52149029cd8f56b145bce4d5a"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013941.479-md.jpg",
+        "type": "file",
+        "md5": "f74a95e52149029cd8f56b145bce4d5a"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013941.479-sm.jpg",
+        "type": "file",
+        "md5": "f74a95e52149029cd8f56b145bce4d5a"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013941.479-xl.jpg",
+        "type": "file",
+        "md5": "f74a95e52149029cd8f56b145bce4d5a"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013941.479-xs.jpg",
+        "type": "file",
+        "md5": "f8af76568f8c47c65b5eb4c0f8c2a1f4"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013947.835-2xl.jpg",
+        "type": "file",
+        "md5": "8c579e34de874fca4476d62f1e385606"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013947.835-lg.jpg",
+        "type": "file",
+        "md5": "8c579e34de874fca4476d62f1e385606"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013947.835-md.jpg",
+        "type": "file",
+        "md5": "8c579e34de874fca4476d62f1e385606"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013947.835-sm.jpg",
+        "type": "file",
+        "md5": "8c579e34de874fca4476d62f1e385606"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013947.835-xl.jpg",
+        "type": "file",
+        "md5": "8c579e34de874fca4476d62f1e385606"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T013947.835-xs.jpg",
+        "type": "file",
+        "md5": "8c579e34de874fca4476d62f1e385606"
+    },
+    {
+        "path": "media/posts/21",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/21/images-2026-11-30T014340.543.jpg",
+        "type": "file",
+        "md5": "d15ae83c31afefc4dce17b169693afaf"
+    },
+    {
+        "path": "/media/posts/21/images-2026-11-30T014347.424.jpg",
+        "type": "file",
+        "md5": "f96bed85e295a4da8d25e0831de88f6b"
+    },
+    {
+        "path": "media/posts/21/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014340.543-2xl.jpg",
+        "type": "file",
+        "md5": "9639df82907f1c80eefe3af91b53c2bd"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014340.543-lg.jpg",
+        "type": "file",
+        "md5": "9639df82907f1c80eefe3af91b53c2bd"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014340.543-md.jpg",
+        "type": "file",
+        "md5": "9639df82907f1c80eefe3af91b53c2bd"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014340.543-sm.jpg",
+        "type": "file",
+        "md5": "9639df82907f1c80eefe3af91b53c2bd"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014340.543-xl.jpg",
+        "type": "file",
+        "md5": "9639df82907f1c80eefe3af91b53c2bd"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014340.543-xs.jpg",
+        "type": "file",
+        "md5": "9639df82907f1c80eefe3af91b53c2bd"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014347.424-2xl.jpg",
+        "type": "file",
+        "md5": "1b702bfa33ffb78612b8542dae6757d1"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014347.424-lg.jpg",
+        "type": "file",
+        "md5": "1b702bfa33ffb78612b8542dae6757d1"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014347.424-md.jpg",
+        "type": "file",
+        "md5": "1b702bfa33ffb78612b8542dae6757d1"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014347.424-sm.jpg",
+        "type": "file",
+        "md5": "1b702bfa33ffb78612b8542dae6757d1"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014347.424-xl.jpg",
+        "type": "file",
+        "md5": "1b702bfa33ffb78612b8542dae6757d1"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T014347.424-xs.jpg",
+        "type": "file",
+        "md5": "1b702bfa33ffb78612b8542dae6757d1"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -1387,7 +1747,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "0e3950e2ddc77153a63d289bbae063cf"
+        "md5": "89af04491a2edf120ffb1eec47a632e6"
     },
     {
         "path": "page/3",
@@ -1397,7 +1757,17 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "9903ce85ec243cc3fbcb0ddf82c421c5"
+        "md5": "6181c8e399434902446e70491205c914"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "1e1a18069e149f4822543422b952eeba"
     },
     {
         "path": "privacy-policy",
@@ -1417,12 +1787,22 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "5253ae2e033e0571f1ea458ea5e725e5"
+        "md5": "b6a12854b1e6204e973f0e9c71ec0fda"
     },
     {
         "path": "sitemap.xsl",
         "type": "file",
         "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "smart-furniture-ideas-for-creating-a-comfortable-and-flexible-living-space",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/smart-furniture-ideas-for-creating-a-comfortable-and-flexible-living-space/index.html",
+        "type": "file",
+        "md5": "83fb241f22e35b510edf7b1b3715f4a1"
     },
     {
         "path": "smart-furniture-solutions-for-comfortable-and-versatile-modern-living-spaces",
@@ -1432,7 +1812,7 @@
     {
         "path": "/smart-furniture-solutions-for-comfortable-and-versatile-modern-living-spaces/index.html",
         "type": "file",
-        "md5": "aa83d7b359520d58eb8c47a070fef2f9"
+        "md5": "f769154a5a4f05a62e9c8bc44396b226"
     },
     {
         "path": "stylish-seating-ideas-to-enhance-comfort-and-flexibility-in-modern-interiors",
@@ -1442,7 +1822,7 @@
     {
         "path": "/stylish-seating-ideas-to-enhance-comfort-and-flexibility-in-modern-interiors/index.html",
         "type": "file",
-        "md5": "82f810ab3291b87b9b0aa15fc8a0929b"
+        "md5": "8338610823f069e48817313bb2d5e800"
     },
     {
         "path": "tags",
@@ -1457,7 +1837,7 @@
     {
         "path": "/tags/accent-lounge-chairs/index.html",
         "type": "file",
-        "md5": "b3c05a608858785ce8c2bdbaa73db4e3"
+        "md5": "6b49fce852fe2c9e63ae160222f9fe82"
     },
     {
         "path": "tags/caramel-top-grain-leather-couches",
@@ -1467,7 +1847,7 @@
     {
         "path": "/tags/caramel-top-grain-leather-couches/index.html",
         "type": "file",
-        "md5": "a39b3b9026fbeb34c8daf195e554a0e7"
+        "md5": "1d62941a853a2f1e1f9794bf58a9e618"
     },
     {
         "path": "tags/deep-green-velvet-sofas",
@@ -1492,7 +1872,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "d3b7b37c165c4734a8c848a149f76714"
+        "md5": "def7f6ba401517d60102000d6fda5237"
     },
     {
         "path": "tags/l-shaped-sectionals",
@@ -1502,7 +1882,7 @@
     {
         "path": "/tags/l-shaped-sectionals/index.html",
         "type": "file",
-        "md5": "f8b8e6a836335331def711760f9ffdb9"
+        "md5": "e6b392d8cc99c9f1479e51975ba6ac31"
     },
     {
         "path": "tags/mid-century-velvet-armchairs",
@@ -1542,7 +1922,7 @@
     {
         "path": "/tags/pull-out-sleeper-couches/index.html",
         "type": "file",
-        "md5": "2fb34e220f4ee5d0af12551ed32fb0d8"
+        "md5": "1e2575d6e4390053e98b8ad8ce89eaee"
     },
     {
         "path": "tags/recliners-and-sleeper-sofas",
@@ -1552,7 +1932,7 @@
     {
         "path": "/tags/recliners-and-sleeper-sofas/index.html",
         "type": "file",
-        "md5": "2ec31b8cce9c518ab65442eb8fc26a7e"
+        "md5": "4839cac07feb7d0db1d073d27269f602"
     },
     {
         "path": "tags/reversible-chaise-couches",
@@ -1572,7 +1952,7 @@
     {
         "path": "/tags/sectional-and-modular-couches/index.html",
         "type": "file",
-        "md5": "8d78f73bda4160916f94da1abd2a8898"
+        "md5": "eff7c65502472ee416cf18c2aa35395d"
     },
     {
         "path": "tags/swivel-accent-chairs",
@@ -1592,7 +1972,7 @@
     {
         "path": "/tags/velvet-and-leather-sofas/index.html",
         "type": "file",
-        "md5": "a011eded048482c41d05ef4d67c364fb"
+        "md5": "8704041113cfbee6385663b33aad1f4a"
     },
     {
         "path": "tags/wingback-lounge-chairs",
@@ -1602,7 +1982,7 @@
     {
         "path": "/tags/wingback-lounge-chairs/index.html",
         "type": "file",
-        "md5": "eaa88809504a59e0e8a08f400ab64cd2"
+        "md5": "3e7e39b5e403dea6177d94c899feaf37"
     },
     {
         "path": "timeless-furniture-designs-that-bring-elegance-and-comfort-to-modern-interiors",
@@ -1612,7 +1992,7 @@
     {
         "path": "/timeless-furniture-designs-that-bring-elegance-and-comfort-to-modern-interiors/index.html",
         "type": "file",
-        "md5": "6bc6b4a504217f53b4f9728a15e44794"
+        "md5": "9339c9e1ae512e8528ea7aedb0e0b514"
     },
     {
         "path": "timeless-living-room-elegance-choosing-furniture-that-combines-comfort-and-sophistication",
@@ -1622,7 +2002,7 @@
     {
         "path": "/timeless-living-room-elegance-choosing-furniture-that-combines-comfort-and-sophistication/index.html",
         "type": "file",
-        "md5": "c53c259abeb7daf0bc3c937b708bcf1f"
+        "md5": "da9547781db411ebf034e25179decce3"
     },
     {
         "path": "transforming-your-living-room-with-comfortable-and-versatile-seating-designs",
@@ -1632,6 +2012,6 @@
     {
         "path": "/transforming-your-living-room-with-comfortable-and-versatile-seating-designs/index.html",
         "type": "file",
-        "md5": "7d29b5399a97a95a8f6b9accf4edbcd8"
+        "md5": "292bcbf17070a4fade43d5b7a6250e79"
     }
 ]
